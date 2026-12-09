@@ -4,10 +4,9 @@ import urllib.request
 
 SOURCE_URL = "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV"
 STREAMS_DIR = "streams"
-ALL_PLAYLIST = "all.m3u8"
+ALL_PLAYLIST = "all.m3u"
 PAGES_BASE_URL = "https://bunkajon000-gif.github.io/bunka-tv-m3u"
 
-# Muayyan kanal raqamlarini qo'lda o'zgarmas oqimga bog'lash
 OVERRIDE_STREAMS = {
     1370: {
         "extinf": "#EXTINF:-1,Milliy TV HD",
@@ -60,7 +59,7 @@ def main() -> None:
             extinf = OVERRIDE_STREAMS[idx]["extinf"]
             stream_url = OVERRIDE_STREAMS[idx]["url"]
 
-        filename = f"{idx}.m3u8"
+        filename = f"{idx}.m3u"
         filepath = os.path.join(STREAMS_DIR, filename)
 
         with open(filepath, "w", encoding="utf-8") as f:
@@ -72,7 +71,7 @@ def main() -> None:
     with open(ALL_PLAYLIST, "w", encoding="utf-8") as f:
         f.write("\n".join(all_lines) + "\n")
 
-    print(f"Yangilandi: {len(channels)} ta kanal.")
+    print(f"Yangilandi: {len(channels)} ta kanal (.m3u).")
 
 
 if __name__ == "__main__":
