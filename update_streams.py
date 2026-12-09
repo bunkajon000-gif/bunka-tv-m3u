@@ -1,69 +1,81 @@
 import os
+import re
 import shutil
 import urllib.request
 
 SOURCE_URL = "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV"
-OUT_DIR = "streams"
+STREAMS_DIR = "streams"
+ALL_PLAYLIST = "all.m3u8"
 
 
-def fetch_text(url: str) -> str:
-    req = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0"}
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+def sanitize_filename(name: str) -> str:
+    cleaned = re.sub(r'[\\/:*?"<>|]+', "", name).strip()
+    return cleaned[:60] if cleaned else "channel"
 
 
-def parse_m3u(text: str) -> list[dict]:
+def parse_m3u(content: str) -> list[dict]:
     channels = []
     current_name = None
+    current_extinf = "#EXTINF:-1,Kanal"
 
-    for raw_line in text.splitlines():
+    for raw_line in content.splitlines():
         line = raw_line.strip()
         if not line:
             continue
         if line.startswith("#EXTINF:"):
+            current_extinf = line
             parts = line.split(",", 1)
-            current_name = parts[1].strip() if len(parts) > 1 else "Channel"
-        elif not line.startswith("#"):
+            current_name = parts[1].strip() if len(parts) > 1 else "Noma'lum kanal"
+        elif line.startswith("http://") or line.startswith("https://"):
             if current_name:
                 channels.append({
+                    "extinf": current_extinf,
                     "name": current_name,
                     "url": line,
                 })
                 current_name = None
+                current_extinf = "#EXTINF:-1,Kanal"
 
     return channels
 
 
 def main() -> None:
-    raw_text = fetch_text(SOURCE_URL)
-    channels = parse_m3u(raw_text)
+    req = urllib.request.Request(
+        SOURCE_URL,
+        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) VLC/3.0.20"},
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        raw_content = resp.read().decode("utf-8", errors="ignore")
 
-    if os.path.exists(OUT_DIR):
-        shutil.rmtree(OUT_DIR)
-    os.makedirs(OUT_DIR, exist_ok=True)
+    channels = parse_m3u(raw_content)
+    if not channels:
+        raise RuntimeError("Manba playlistidan kanallar o'qilmadi.")
+
+    if os.path.exists(STREAMS_DIR):
+        shutil.rmtree(STREAMS_DIR)
+    os.makedirs(STREAMS_DIR, exist_ok=True)
 
     all_lines = ["#EXTM3U"]
 
     for idx, ch in enumerate(channels, start=1):
-        stream_url = ch["url"]
-        name = ch["name"]
+        stream_filename = f"{idx}.m3u8"
+        stream_path = os.path.join(STREAMS_DIR, stream_filename)
 
-        # Har bir kanal uchun alohida .m3u8 fayl (masalan: streams/1.m3u8)
-        per_channel_path = os.path.join(OUT_DIR, f"{idx}.m3u8")
-        content = f"#EXTM3U\n#EXTINF:-1,{name}\n{stream_url}\n"
-        with open(per_channel_path, "w", encoding="utf-8") as f:
-            f.write(content)
+        single_m3u = (
+            "#EXTM3U\n"
+            f"{ch['extinf']}\n"
+            f"{ch['url']}\n"
+        )
+        with open(stream_path, "w", encoding="utf-8") as f:
+            f.write(single_m3u)
 
-        all_lines.append(f"#EXTINF:-1,{idx}. {name}")
-        all_lines.append(stream_url)
+        all_lines.append(ch["extinf"])
+        all_lines.append(f"https://bunkajon000-gif.github.io/bunka-tv-m3u/streams/{stream_filename}")
 
-    with open("all.m3u8", "w", encoding="utf-8") as f:
+    with open(ALL_PLAYLIST, "w", encoding="utf-8") as f:
         f.write("\n".join(all_lines) + "\n")
 
-    print(f"Yangilandi: {len(channels)} ta kanal")
+    print(f"Yangilandi: {len(channels)} ta kanal.")
 
 
 if __name__ == "__main__":
