@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AntennaWar.ru" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="ANTENNA (VPN)",ANTENNA Военные
+https://live.antenna-tv.com/voennye/index.m3u8

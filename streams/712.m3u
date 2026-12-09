@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="С сайтов (VPN)" tvg-logo="https://logotype.download/tv/12186.png",ТРК 555 HD
+http://trk555.tv:8888/live

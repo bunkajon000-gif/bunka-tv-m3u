@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AntennaNewYear.ru" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="ANTENNA (VPN)",ANTENNA Новогоднее кино
+https://live.antenna-tv.com/novogodnee/index.m3u8

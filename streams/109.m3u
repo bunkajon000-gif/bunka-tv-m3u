@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="TEST (VPN)",Еврокино
+http://vod.tuva.ru/eurokino/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="TEST (VPN)",Kino TV
+http://vod.tuva.ru/kinotv/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Antenna70S.ru" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="ANTENNA (VPN)",ANTENNA Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8

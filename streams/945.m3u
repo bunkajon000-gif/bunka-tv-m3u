@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AntennaVyzhivanie.ru" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="ANTENNA (VPN)",ANTENNA Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Первый канал
+http://127.0.0.1:6878/ace/getstream?id=50bc2f512793f1e745fb5bd5b5a6afca199c2d19

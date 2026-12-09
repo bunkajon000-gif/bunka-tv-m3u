@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AntennaEkranizacii.ru" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="ANTENNA (VPN)",ANTENNA Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8

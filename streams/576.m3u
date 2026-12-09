@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="Музыкальные 🎶" tvg-logo="https://barazaradio.com/wp-content/uploads/2022/12/logo-300x300.png",Baraza TV Hits
+https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8

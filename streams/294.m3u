@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="Datacamp Limited",ТНТ HD
+http://185.76.10.53:8080/srv5/tnt_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471

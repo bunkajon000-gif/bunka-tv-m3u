@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AntennaKadrVoennoe.ru" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="КАДР (VPN)",КАДР Военное
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8

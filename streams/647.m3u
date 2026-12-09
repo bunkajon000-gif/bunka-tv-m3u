@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="С сайтов" tvg-logo="https://tva.ua/wp-content/uploads/2020/01/tva-new-logo.png",ТВА
+https://hls.cdn.ua/tva.ua_live/livestream/chunklist.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="С сайтов (VPN)",Алмазный край
+https://stream.almaz-media.tv:8080/hls/720.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="TEST (VPN)" tvg-logo="https://i.postimg.cc/qBLsmz8P/1.jpg",Region
+http://31.192.249.68:8080/4.m3u8

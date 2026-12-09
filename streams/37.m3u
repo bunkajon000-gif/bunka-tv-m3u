@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="TEST ⓵" tvg-id="deutsche-welle-eu", Deutsche Welle
+https://api-tv.ipnet.ua/api/v1/manifest/2118742360.m3u8

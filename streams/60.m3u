@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png" ,IRIB UHD
+https://ncdn.telewebion.ir/faratar/live/2160p/index.m3u8
