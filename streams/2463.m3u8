@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,Жара
+http://127.0.0.1:6878/ace/getstream?id=0f777acf2def9b2c0ae254041796fbae5ba60501

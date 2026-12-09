@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,Наш Кинопоказ HD
+http://127.0.0.1:6878/ace/getstream?id=ea3446c59eb4f6083c98a73e367b262e7e89c6ed

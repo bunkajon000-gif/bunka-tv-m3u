@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,RTL UHD
+http://127.0.0.1:6878/ace/getstream?id=45ed51e89ea0bd4d2ced6640a5ef4b3524a07744

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,TV1000 HD
+http://127.0.0.1:6878/ace/getstream?id=ae0d6d703ef80198263a1a868740cf059eac4e9e

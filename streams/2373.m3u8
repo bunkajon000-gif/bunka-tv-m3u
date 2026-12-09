@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,Домашний HD
+http://127.0.0.1:6878/ace/getstream?id=66e2f44bd0a7687a61f5cc4f03bcfc20a505057c

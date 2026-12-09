@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,FAN
+http://127.0.0.1:6878/ace/getstream?id=75860e73e6149fed0f781f08e7f93b19c9dc00d2
