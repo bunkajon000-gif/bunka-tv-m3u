@@ -7,6 +7,14 @@ STREAMS_DIR = "streams"
 ALL_PLAYLIST = "all.m3u8"
 PAGES_BASE_URL = "https://bunkajon000-gif.github.io/bunka-tv-m3u"
 
+# Muayyan kanal raqamlarini qo'lda o'zgarmas oqimga bog'lash
+OVERRIDE_STREAMS = {
+    1370: {
+        "extinf": "#EXTINF:-1,Milliy TV HD",
+        "url": "https://iptv.itv.uz/hls/live/t/_SGyyxcQ3Fx775iscSE5-A/e/1796846488/1014/index.m3u8?ip=2.59.161.252",
+    }
+}
+
 
 def parse_m3u(content: str) -> list[dict]:
     channels = []
@@ -45,13 +53,20 @@ def main() -> None:
     all_lines = ["#EXTM3U"]
 
     for idx, ch in enumerate(channels, start=1):
+        extinf = ch["extinf"]
+        stream_url = ch["url"]
+
+        if idx in OVERRIDE_STREAMS:
+            extinf = OVERRIDE_STREAMS[idx]["extinf"]
+            stream_url = OVERRIDE_STREAMS[idx]["url"]
+
         filename = f"{idx}.m3u8"
         filepath = os.path.join(STREAMS_DIR, filename)
 
         with open(filepath, "w", encoding="utf-8") as f:
-            f.write(f"#EXTM3U\n{ch['extinf']}\n{ch['url']}\n")
+            f.write(f"#EXTM3U\n{extinf}\n{stream_url}\n")
 
-        all_lines.append(ch["extinf"])
+        all_lines.append(extinf)
         all_lines.append(f"{PAGES_BASE_URL}/{STREAMS_DIR}/{filename}")
 
     with open(ALL_PLAYLIST, "w", encoding="utf-8") as f:
