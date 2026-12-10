@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",AMAZON PRIME VIDEO 6 HD
-http://127.0.0.1:6878/ace/getstream?id=26e31f091414fb036917a255b4adaf12b2f3da5b
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",AMAZON PRIME VIDEO 3 HD
+http://127.0.0.1:6878/ace/getstream?id=7b979c38e2565ea0ce4c6ec3c13f6edf05b0c08c

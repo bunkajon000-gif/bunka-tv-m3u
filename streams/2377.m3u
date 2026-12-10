@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",ТНТ Music
-http://127.0.0.1:6878/ace/getstream?id=347126177d806d4578b249807200e71db6470b63
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Bridge TV
+http://127.0.0.1:6878/ace/getstream?id=e4cd583c183e449d129727c969355e7e9b7d3792

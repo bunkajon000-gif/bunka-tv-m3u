@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="АСАРТА (🇷🇺VPN)",ТНТ
-http://5.188.221.43:8080/play/tnt
+#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",БОКС ТВ
+http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER

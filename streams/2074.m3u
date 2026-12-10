@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/159?unique=2026-07-31+08%3A34%3A53.171739&access_token=a8becefe-c205-4a32-94b3-204abbd9c3de",ZubrilomFilm
-http://kinowalk.hopto.org/zubrilomfilm_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/145?unique=2026-05-08+10%3A10%3A26.888981&access_token=a42741f9-209b-4564-8365-956cb507495f",VideoSerial
+http://kinowalk.hopto.org/video_serial_live

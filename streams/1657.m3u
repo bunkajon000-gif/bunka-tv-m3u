@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="АСАРТА (🇷🇺VPN)",Звезда
-http://5.188.221.43:8080/play/zvezda
+#EXTINF:-1 group-title="АСАРТА (🇷🇺VPN)",СТС
+http://5.188.221.43:8080/play/sts

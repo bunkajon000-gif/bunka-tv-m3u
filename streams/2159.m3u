@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Спорткомплекс 🏆" tvg-logo="https://assets-imgx.fubo.tv/marketing/lp/images/fsn/fsn-logo-white.png",Fubo Sports Network
-https://playout.fubo.tv/plex/3.m3u8
+#EXTINF:-1 group-title="Спорткомплекс 🏆" ,Беларусь 5
+https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
