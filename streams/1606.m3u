@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",СПАС
-http://31.210.208.171:8080/spas/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",Родное кино
+http://31.210.208.171:8080/rodnoe_kino/index.m3u8?token=+W2MSER

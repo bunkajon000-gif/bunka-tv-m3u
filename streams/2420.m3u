@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Extreme Sports
-http://127.0.0.1:6878/ace/getstream?id=73ff07648e367efebd94636047b07625f664a082
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Футбол HD
+http://127.0.0.1:6878/ace/getstream?id=fce354f24fe26ca527e2c38b14eb7b0c81f756dd

@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",[magenta] Sport 8 - myTeamTV
-http://127.0.0.1:6878/ace/getstream?infohash=6d2d997aea908ffc6c61b43b5053f65c3b02f4df
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",[magenta] Sport 5 - myTeamTV
+http://127.0.0.1:6878/ace/getstream?infohash=92d464a26a857d119c098eefac43bfb25e6e5f1a

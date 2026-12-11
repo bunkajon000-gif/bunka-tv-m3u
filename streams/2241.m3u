@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Феникс Плюс Кино
-http://127.0.0.1:6878/ace/getstream?id=505d4c6259acfea0ee5d9b1f26f7badd447f69f6
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Kinowood HD
+http://127.0.0.1:6878/ace/getstream?infohash=cf385eaf158c40a4fc54488d749a7265c64f78fb

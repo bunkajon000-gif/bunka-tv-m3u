@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Dubai Racing 3
-http://127.0.0.1:6878/ace/getstream?infohash=f6927bae7a816d9a3c200e63df032c09671b971f
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Dubai One
+http://127.0.0.1:6878/ace/getstream?infohash=43bfa03755428b42fedf2f88bf8a3879add9907a
