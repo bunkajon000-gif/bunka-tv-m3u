@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Родное кино
-http://127.0.0.1:6878/ace/getstream?id=b46c879a624e1d0aa8eeb18300cda7413657e80a
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Наше новое кино HD
+http://127.0.0.1:6878/ace/getstream?id=ae38625cca3cae6873509ba05b99aa1af5ec0f4e

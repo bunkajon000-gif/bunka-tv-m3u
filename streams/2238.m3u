@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Enter-фільм HD UA
-http://127.0.0.1:6878/ace/getstream?infohash=39a3275a405cf97ebe4682c6af262e80df2a82e9
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Joker Fantastika
+http://127.0.0.1:6878/ace/getstream?infohash=6a5aa717078ff8db2704a5acf566c027760eaa93

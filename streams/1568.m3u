@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",Пятый канал
-http://31.210.208.171:8080/5kanal/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",FAN
+http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER

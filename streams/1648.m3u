@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",БОКС ТВ
-http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="Квант-Телеком (VPN 🇷🇺)",СТАРТ HD
+http://31.210.208.171:8080/start/index.m3u8?token=+W2MSER
