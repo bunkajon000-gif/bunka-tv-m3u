@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Старт
-http://127.0.0.1:6878/ace/getstream?id=4b129146077c1e357e4ab341448b9fb629f939dc
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",MMA-TV
+http://127.0.0.1:6878/ace/getstream?infohash=f562d8a45a5475599fbd2ad18886b0cc847f75e4

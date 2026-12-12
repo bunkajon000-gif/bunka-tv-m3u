@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Kinowood HD
-http://127.0.0.1:6878/ace/getstream?infohash=cf385eaf158c40a4fc54488d749a7265c64f78fb
+#EXTINF:-1 group-title="↕️ Торрент ТВ ↕️",Kinosweet
+http://127.0.0.1:6878/ace/getstream?infohash=e981baec77ccfefaa20e4f948015fa5f470e59df
